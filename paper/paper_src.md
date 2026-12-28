@@ -24,6 +24,8 @@ We make three contributions. *First*, we audit a learned contrast through an obs
 
 ## II. Related Work
 
+This work draws on four strands: selection bias, case-control offsets, learning from selective labels, and partial identification. For each strand, we state what is known and how our use of it differs.
+
 **Selection bias and its direction.** Epidemiology writes selection bias as a factor on the odds ratio, built from the selection probabilities of the exposure-by-outcome table [@kleinbaum; @greenland], and bounds it [@smith19]. The direction of collider bias between binary variables is known in closed form [@nguyen]. Reversal by selection has been analyzed for the obesity paradox [@banack] and in modern cohorts [@griffith]. Our Lemma 1 restates these results with verification ratios.
 
 **Case-control offsets.** Case-control sampling on the outcome alone leaves the slopes of a correct logistic model unchanged [@prentice]. Local case-control sampling also selects on covariates and corrects the fit by a known offset [@fithian]. Under misspecification, case-control sampling can even reverse a fitted coefficient [@fithian, Sec. 2.2, Example 1]. The algebra and the possibility of reversal are thus known. Here the offset is set by the verification process of a released cohort, not by the analyst. We read its stratum contrast as a statement about the outputs of two learners on one evaluation population, and compare it with the effects of designed training rules.
@@ -35,6 +37,8 @@ We make three contributions. *First*, we audit a learned contrast through an obs
 These strands leave open what verification predicts for an output contrast of a trained classifier, and what the same records then say about disease on the same input and population. We follow one contrast through both questions.
 
 ## III. Method
+
+This section defines the comparison between the two learners and what it can say about disease. We first state the causal model and the contrasts under study. We then derive the training-selection offset, which uses recorded labels only. Classical identities and an identified set next relate the recorded labels to latent disease. The data, the learners and the resampling plan close the section.
 
 ### A. Causal model
 
@@ -136,6 +140,8 @@ Three signs must be kept apart. The sign of ψ_k^ε is fixed by the source law, 
 
 ## IV. Results
 
+The results follow the two questions of the Introduction. For the first, we report the observed reversal and then the reversals produced by design. We compare both with the offset and the count benchmark, and examine how far the observed reversal holds in restricted populations. For the second, we turn to latent disease and show how the estimated bounds depend on the assumptions.
+
 ### A. Learner reversal on ISIC-2024
 
 Table 1 reports the six primary comparisons. All had opposite-sign point estimates, and the two contrasts had opposite signs in {{V:opp_lo}} to {{V:opp_hi}} of the 5,000 refits. With validation fixed, two were quantile-separated with a resolved label: color variegation and size, both with image features. In three others the interval of Δ_M0 reached zero. Color variegation with tabular features was unresolved, because only {{V:t_c_mc}} percent of Monte Carlo resamples reproduced its label (Supplementary Table {{T:mc43}}). The gap Δ_M0 − Δ_M2 was more stable than the two signs. For all five concepts in both families, its 0.42 to 99.58 percent interval excluded zero, and it kept the sign of its point estimate in at least {{V:gap_min}} of 5,000 refits (Supplementary Table {{T:center60}}). A stable gap is not a stable reversal. For border irregularity with image features, the gap interval excluded zero, yet only {{V:bi_opp}} of 5,000 refits had opposite signs. The secondary concepts also had opposite point signs, but their intervals of Δ_M0 contained zero (Supplementary Table {{T:main43}}).
@@ -214,11 +220,13 @@ In semi-synthetic designs on ISIC-2024 inputs, two-branch plug-in sets at the tr
 
 ## V. Discussion
 
+In this cohort, changing the training negatives reversed some learned contrasts by design. The released records did not settle the sign of the disease contrast. We first discuss what supports the first finding and how far the observed reversal holds. We then state what the evidence leaves open, the threats to validity and the implications.
+
 **What the evidence supports.** At matched size, class composition and validation, biopsied instead of random training negatives reversed color variegation and size. Tagged negatives without linked histopathology did so for color variegation. Each is a total effect of changing the pool and singles out none of its attributes. At a fixed expected number of negatives, an inclusion rule moved each selected contrast in the predicted direction. The offset is exact only for Bayes-optimal learners. Pooled over cells, the count benchmark matched the directions and signs of trained networks at least as often, with errors of a different type (Section IV-C). In magnitude, the offset was closer only for some designs, inputs and output scales.
 
 **How far the observed reversal holds.** The M0–M2 comparison is not randomized. Size with image features is the firmest case. Its signs separated in all three percentile analyses of Table 1 and on the propensity-restricted test subsets with σ̂ held fixed. Yet its M2 contrast was near zero as a slope, and its reflected M2 interval included zero. Color variegation depends on the resampling protocol and on the test lesions (Sections IV-A and IV-D).
 
-**What the evidence does not support.** We do not claim that verification always reverses learned relationships, that clinical verification caused the M0–M2 reversal, or that a reversed contrast identifies the concept on which selection acted. Nor do we claim a disease-relative reversal on the learner scale. A valid floor strictly above the oracle tipping floor *s*∗ gives ψ_k > 0 on the unclipped logit. Table 2 gives plug-in values for ψ_k^ε that need not bound *s*∗.
+**What the evidence does not support.** We do not claim that verification always reverses learned relationships, that it caused the M0–M2 reversal, or that a reversed contrast identifies the concept on which selection acted. Nor do we claim a learner-scale reversal relative to disease. A valid floor strictly above the oracle tipping floor *s*∗ gives ψ_k > 0 on the unclipped logit. The plug-in tipping floors and stability thresholds for ψ_k^ε in Table 2 need not bound *s*∗.
 
 **Threats to validity.** All probabilities refer to the released cohort, whose patients, lesions and captures were selected by tags, size and links to pathology [@kurtansky]. The six comparisons were fixed after a first inspection, and most other analyses were added later (Section III-G). The disease analyses assume that linked histopathology records the class at the imaging visit and count the 114 indeterminate results as non-malignant. The thresholds of Table 2 were not evaluated under another coding. The concepts are photographic measurements, and color depends on lighting. White light was concentrated at one site (Supplementary Section S6). The primary labels describe sign stability under resampling within one split with 209 test patients, not coverage for new patients or sites. In the control for the source of negatives, every biopsied arm draws 320 of the same 400 lesions, from {{V:bio_pat}} patients, so its counts of 20 in 20 describe stability under redraws from fixed pools, not under a new sample of patients. Evidence for the primary learner-reversal finding comes from ISIC-2024 alone.
 
@@ -236,7 +244,7 @@ The released records did not establish a learner-scale reversal relative to late
 
 **Data availability.** Both data sets are public. ISIC-2024 is available from the ISIC Archive [@kurtansky] and PAD-UFES-20 from Mendeley Data [@pacheco]. No new data were collected.
 
-**Code availability.** The scripts that produce every number, table and figure are available with the symbolic checks, the unit tests and the analysis lock. The version reported here is release v1.50-submission, https://github.com/dqtoan87/CausalReversal/tree/v1.50-submission. Supplementary Section S8 maps each result to its script.
+**Code availability.** The scripts that produce every number, table and figure are available with the symbolic checks, the unit tests and the analysis lock. The version reported here is release v1.51-submission, https://github.com/dqtoan87/Causal_Reversal/tree/v1.51-submission. Supplementary Section S8 maps each result to its script.
 
 **Ethics.** This is a secondary analysis of two de-identified public data sets released under the approvals documented by their providers. No further approval was required.
 

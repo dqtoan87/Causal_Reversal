@@ -1,4 +1,4 @@
-# CausalReversal
+# Causal_Reversal
 
 Code, manuscript sources and numerical results for the paper
 
@@ -34,7 +34,7 @@ Model checkpoints, image embeddings (`Result/embeddings/`) and cached nuisance a
 ```bash
 cd Code
 python3 vl0_embed.py --datasets isic2024   # ISIC-2024 only: every main analysis
-python3 vl0_embed.py --datasets padufes    # PAD-UFES-20: Section IV-E
+python3 vl0_embed.py --datasets padufes    # PAD-UFES-20: Section IV-D
 ```
 
 Keep `Result/vl_split.json` unchanged: rebuilding the split without retraining every model breaks the patient-disjoint property.
