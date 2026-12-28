@@ -13,5 +13,5 @@ P3=$!
 python3 vr22_pointwise_bridge.py > $L/vr22_pointwise_bridge.log 2>&1
 wait $P1 $P2 $P3
 python3 vr19_primary_bootstrap.py --summarize > $L/vr19_summary.log 2>&1
-cd ../paper && python3 build_paper.py > ../Result/logs/build.log 2>&1 && python3 build_supplementary.py >> ../Result/logs/build.log 2>&1 && python3 check_split.py paper.md supplementary.md >> ../Result/logs/build.log 2>&1
+python3 ../Tables/build_tables.py > $L/build.log 2>&1
 echo "ROUND3 DONE $(date)"

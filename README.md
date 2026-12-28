@@ -1,6 +1,6 @@
 # Causal_Reversal
 
-Code and numerical results for the paper
+Code, tables and numerical results for the paper
 
 **Causal Analysis of Learning Reversal under Selective Verification in Skin Cancer Classification**
 Quang Toan Dao and Viet Anh Nguyen, Institute of Information Technology, Vietnam Academy of Science and Technology.
@@ -11,6 +11,7 @@ Quang Toan Dao and Viet Anh Nguyen, Institute of Information Technology, Vietnam
 | --- | --- |
 | `Code/` | Analysis scripts `vr*.py`, their drivers `run_*.sh` and `supervise_*.sh`, the shared modules (`sv_common.py`, `vl_common.py`, `vl_models.py`) and the scripts that build the frozen inputs (`vl0_embed.py`, `vl1_identification.py`, `vl3_learning.py`, `sv2_bracket.py`) |
 | `Result/` | JSON output of every script, including per-replicate bootstrap files in `vr19/`, `vr24/`, `vr30/`, `vr36/`, `vr39/`, `vr46/`, `vr51/`, `vr55/`, `vr59/` and `vr61/`, and the frozen patient split `vl_split.json` |
+| `Tables/` | `build_tables.py`, which rebuilds the tables of the paper and the supplement from `Result/`, its two modules (`paper_numbers.py`, `supplementary_tables.py`), the table numbers (`table_index.json`) and the stored output (`main_tables.md`, `supplementary_tables.md`, `main_text_numbers.json`) |
 | `analysis_lock.md` | Analysis lock: primary, secondary and exploratory outcomes and the claims allowed for each |
 
 The last table of Supplementary Section S8 maps every table, figure and number in the paper to the script and output that produce it. Section S8 also gives the command chain that regenerates Table 1 from the data, including the three original fits (`--start -3 --end 0`).
@@ -38,7 +39,14 @@ python3 vl0_embed.py --datasets padufes    # PAD-UFES-20: Section IV-D
 
 Keep `Result/vl_split.json` unchanged: rebuilding the split without retraining every model breaks the patient-disjoint property.
 
-## Stored results behind the tables
+## Rebuilding the tables from the stored results
+
+No training and no data are needed for this step, and it needs only Python and NumPy. It rebuilds Tables 1 and 2, the 80 computed tables of the supplement and the numbers of the main text, and it runs the assertions that tie the statements of the text to the stored results. The other six supplementary tables hold text only.
+
+```bash
+python3 Tables/build_tables.py            # writes the output files in Tables/
+python3 Tables/build_tables.py --check    # compares a rebuild with the stored output
+```
 
 Table 1 is read from `Result/vr43_three_seed_primary.json`, `vr47_counts_audit.json`, `vr60_stored_checks.json`, `vr61_export_rule.json` and `vr63_stored_checks.json`. Table 2 is read from `Result/vr30_q_bootstrap.json`, `vr38_logit_tail.json` and `vr59_image_bounds.json`.
 

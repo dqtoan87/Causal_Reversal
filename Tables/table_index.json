@@ -1,0 +1,592 @@
+{
+ "tables": [
+  {
+   "number": "S1",
+   "key": "notation",
+   "caption": "Notation used in the paper and in the code.",
+   "generator": null
+  },
+  {
+   "number": "S2",
+   "key": "theory42",
+   "caption": "Stratum formula and sharp set on a known population.",
+   "generator": "theory42"
+  },
+  {
+   "number": "S3",
+   "key": "theory",
+   "caption": "Validation of the identities.",
+   "generator": "theory"
+  },
+  {
+   "number": "S4",
+   "key": "symbolic",
+   "caption": "Symbolic checks.",
+   "generator": null
+  },
+  {
+   "number": "S5",
+   "key": "psisim",
+   "caption": "Proposition 2 in simulation.",
+   "generator": "psisim"
+  },
+  {
+   "number": "S6",
+   "key": "psistress",
+   "caption": "Stress test of Proposition 2.",
+   "generator": "psistress"
+  },
+  {
+   "number": "S7",
+   "key": "semi34",
+   "caption": "Semi-synthetic test of the plug-in set at the true floor.",
+   "generator": "semi34"
+  },
+  {
+   "number": "S8",
+   "key": "semibridge34",
+   "caption": "Lesion-level slope of the learner gap in the semi-synthetic designs.",
+   "generator": "semibridge34"
+  },
+  {
+   "number": "S9",
+   "key": "local34",
+   "caption": "Semi-synthetic test with the floor violated where verification is rarest.",
+   "generator": "local34"
+  },
+  {
+   "number": "S10",
+   "key": "definitions",
+   "caption": "Learned contrasts under seven concept definitions.",
+   "generator": "definitions"
+  },
+  {
+   "number": "S11",
+   "key": "scale62",
+   "caption": "Learned contrasts under two other summaries of the output.",
+   "generator": "scale62"
+  },
+  {
+   "number": "S12",
+   "key": "settings",
+   "caption": "Training settings of the learner families.",
+   "generator": null
+  },
+  {
+   "number": "S13",
+   "key": "manifest",
+   "caption": "Inputs of the learners.",
+   "generator": null
+  },
+  {
+   "number": "S14",
+   "key": "repr",
+   "caption": "Representation diagnostics after fine-tuning.",
+   "generator": "repr"
+  },
+  {
+   "number": "S15",
+   "key": "headswap",
+   "caption": "Head swap on fine-tuned encoders.",
+   "generator": "headswap"
+  },
+  {
+   "number": "S16",
+   "key": "main43",
+   "caption": "Learned contrasts of the frozen-feature learners for all five concepts, validation set fixed.",
+   "generator": "main43"
+  },
+  {
+   "number": "S17",
+   "key": "clip50",
+   "caption": "Learned contrasts with the clipped and the direct output logit.",
+   "generator": "clip50"
+  },
+  {
+   "number": "S18",
+   "key": "vr51",
+   "caption": "Primary bootstrap with direct logits and with M2 trained without indeterminate biopsies.",
+   "generator": "vr51"
+  },
+  {
+   "number": "S19",
+   "key": "targets",
+   "caption": "Populations, sources of randomness and meaning of the intervals.",
+   "generator": null
+  },
+  {
+   "number": "S20",
+   "key": "patient54",
+   "caption": "Lesion-weighted and patient-weighted primary contrasts.",
+   "generator": "patient54"
+  },
+  {
+   "number": "S21",
+   "key": "seed39",
+   "caption": "Seed and patient-resampling variability of the primary contrasts.",
+   "generator": "seed39"
+  },
+  {
+   "number": "S22",
+   "key": "joint19",
+   "caption": "One-seed joint bootstrap intervals for the frozen-feature families.",
+   "generator": "joint19"
+  },
+  {
+   "number": "S23",
+   "key": "full30",
+   "caption": "Sign separation and plug-in tipping floor with all three splits resampled.",
+   "generator": "full30"
+  },
+  {
+   "number": "S24",
+   "key": "mc47",
+   "caption": "Monte Carlo resolution of the labels with all three splits resampled.",
+   "generator": "mc47"
+  },
+  {
+   "number": "S25",
+   "key": "endpoints63",
+   "caption": "Endpoints that decide sign separation with all three splits resampled, full release and lesions of at least 2.5 mm.",
+   "generator": "endpoints63"
+  },
+  {
+   "number": "S26",
+   "key": "sub36",
+   "caption": "Primary comparisons under half-sampling of patients, descriptive intervals.",
+   "generator": "sub36"
+  },
+  {
+   "number": "S27",
+   "key": "mc43",
+   "caption": "Monte Carlo audit of the primary three-seed bootstrap.",
+   "generator": "mc43"
+  },
+  {
+   "number": "S28",
+   "key": "center60",
+   "caption": "Center of the refitted contrasts, reflected intervals and the learner gap.",
+   "generator": "center60"
+  },
+  {
+   "number": "S29",
+   "key": "alt",
+   "caption": "Tests of alternative explanations for the learner reversal.",
+   "generator": "alt"
+  },
+  {
+   "number": "S30",
+   "key": "size_matched",
+   "caption": "Size-matched control, 20 replicates per arm.",
+   "generator": "size_matched"
+  },
+  {
+   "number": "S31",
+   "key": "matched55",
+   "caption": "Size-matched control with a shared validation set, 20 replicates.",
+   "generator": "matched55"
+  },
+  {
+   "number": "S32",
+   "key": "pools65",
+   "caption": "Attributes of the training pools of recorded negatives in the size-matched controls.",
+   "generator": "pools65"
+  },
+  {
+   "number": "S33",
+   "key": "source67",
+   "caption": "Effect of the source of training negatives with a shared validation set, and the two predictions.",
+   "generator": "source67"
+  },
+  {
+   "number": "S34",
+   "key": "arms21",
+   "caption": "Observed and predicted shift of the learned contrast from the random arm, calibrated learners.",
+   "generator": "arms21"
+  },
+  {
+   "number": "S35",
+   "key": "dose46",
+   "caption": "Selection dose on training lesions only.",
+   "generator": "dose46"
+  },
+  {
+   "number": "S36",
+   "key": "spill46",
+   "caption": "Dose slopes of all five concepts under the training-only dose.",
+   "generator": "spill46"
+  },
+  {
+   "number": "S37",
+   "key": "dose60",
+   "caption": "Effects of the selection dose against the neutral rule η = 0.",
+   "generator": "dose60"
+  },
+  {
+   "number": "S38",
+   "key": "dose32",
+   "caption": "Joint training-and-validation dose.",
+   "generator": "dose32"
+  },
+  {
+   "number": "S39",
+   "key": "gumbel26",
+   "caption": "Inclusion probabilities under sampling without replacement, recorded-negative training pool of 241,263 lesions, 320 draws.",
+   "generator": "gumbel26"
+  },
+  {
+   "number": "S40",
+   "key": "dose21",
+   "caption": "Selection dose under sampling without replacement.",
+   "generator": "dose21"
+  },
+  {
+   "number": "S41",
+   "key": "ess21",
+   "caption": "Support of the selection dose for color variegation.",
+   "generator": "ess21"
+  },
+  {
+   "number": "S42",
+   "key": "dose54",
+   "caption": "Tertile inclusion ratio of the designed dose against the release-level verification ratio.",
+   "generator": "dose54"
+  },
+  {
+   "number": "S43",
+   "key": "dosepairs63",
+   "caption": "Observed effects of the designed dose against the offset and the count benchmark.",
+   "generator": "dosepairs63"
+  },
+  {
+   "number": "S44",
+   "key": "aggregation64",
+   "caption": "Predictions from the known rule by order of averaging and group of lesions.",
+   "generator": "aggregation64"
+  },
+  {
+   "number": "S45",
+   "key": "dosesign69",
+   "caption": "Sign of the mean contrast at a designed dose, predicted from the contrast at the neutral dose.",
+   "generator": "dosesign69"
+  },
+  {
+   "number": "S46",
+   "key": "pointwise22",
+   "caption": "Observed and predicted learner gap Δ_M0 − Δ_M2, calibrated learners, 200 joint resamples.",
+   "generator": "pointwise22"
+  },
+  {
+   "number": "S47",
+   "key": "sign60",
+   "caption": "Sign and magnitude of the gap from the predicted offset and from counts, 200 joint resamples.",
+   "generator": "sign60"
+  },
+  {
+   "number": "S48",
+   "key": "gapscale71",
+   "caption": "Observed M0–M2 gap on the raw and on the calibrated logit, with the errors of the two predictions, 50 joint resamples.",
+   "generator": "gapscale71"
+  },
+  {
+   "number": "S49",
+   "key": "family68",
+   "caption": "Difference between the tabular and the image pipeline, observed and predicted.",
+   "generator": "family68"
+  },
+  {
+   "number": "S50",
+   "key": "bridge55",
+   "caption": "Calibrated M2 contrast predicted within the same replicate.",
+   "generator": "bridge55"
+  },
+  {
+   "number": "S51",
+   "key": "eiv27",
+   "caption": "Split-sample errors-in-variables diagnostic for the lesion-level slope.",
+   "generator": "eiv27"
+  },
+  {
+   "number": "S52",
+   "key": "bridge33",
+   "caption": "Lesion-level slope of the learner gap for two model classes of ĝ.",
+   "generator": "bridge33"
+  },
+  {
+   "number": "S53",
+   "key": "within",
+   "caption": "Within-patient and between-patient dependence of verification on appearance among recorded negatives.",
+   "generator": "within"
+  },
+  {
+   "number": "S54",
+   "key": "stage60",
+   "caption": "Factorization of the verification ratio among recorded negatives.",
+   "generator": "stage60"
+  },
+  {
+   "number": "S55",
+   "key": "layers69",
+   "caption": "Log odds ratio of the recorded label between the outer tertiles, by layer of the release.",
+   "generator": "layers69"
+  },
+  {
+   "number": "S56",
+   "key": "export61",
+   "caption": "Verification ratios and marginal analysis among lesions of at least 2.5 mm.",
+   "generator": "export61"
+  },
+  {
+   "number": "S57",
+   "key": "refit61",
+   "caption": "Learned contrasts among lesions of at least 2.5 mm.",
+   "generator": "refit61"
+  },
+  {
+   "number": "S58",
+   "key": "support63",
+   "caption": "Training lesions of M2 in the outer tertiles, full release and lesions of at least 2.5 mm.",
+   "generator": "support63"
+  },
+  {
+   "number": "S59",
+   "key": "sites",
+   "caption": "Adjusted log odds ratio of verification among recorded negatives by acquisition site, with standard errors.",
+   "generator": "sites"
+  },
+  {
+   "number": "S60",
+   "key": "sitehet",
+   "caption": "Heterogeneity of the adjusted log odds ratio of verification across acquisition sites.",
+   "generator": "sitehet"
+  },
+  {
+   "number": "S61",
+   "key": "loso",
+   "caption": "Learned contrasts with one acquisition site left out, mean over seeds 0 to 2.",
+   "generator": "loso"
+  },
+  {
+   "number": "S62",
+   "key": "light55",
+   "caption": "Color variegation contrasts by capture lighting, original fits.",
+   "generator": "light55"
+  },
+  {
+   "number": "S63",
+   "key": "support19",
+   "caption": "Learned contrasts in a verification-propensity-restricted test population, joint intervals.",
+   "generator": "support19"
+  },
+  {
+   "number": "S64",
+   "key": "overlap",
+   "caption": "Learned contrasts on all test lesions, on those above the verification-propensity cutoff and on manually tagged ones.",
+   "generator": "overlap"
+  },
+  {
+   "number": "S65",
+   "key": "sigma37",
+   "caption": "Verification-propensity-restricted analysis under three estimates of σ, test-patient bootstrap conditional on the fitted learners.",
+   "generator": "sigma37"
+  },
+  {
+   "number": "S66",
+   "key": "comp40",
+   "caption": "Contrasts of color variegation among the retained test lesions, unweighted and reweighted.",
+   "generator": "comp40"
+  },
+  {
+   "number": "S67",
+   "key": "partial40",
+   "caption": "Marginal tertile contrasts and a weighting sensitivity analysis toward balance on the other concepts.",
+   "generator": "partial40"
+  },
+  {
+   "number": "S68",
+   "key": "balance54",
+   "caption": "Balance of the reweighted contrasts among retained lesions and of the balanced contrasts.",
+   "generator": "balance54"
+  },
+  {
+   "number": "S69",
+   "key": "pad",
+   "caption": "Learned contrasts on PAD-UFES-20.",
+   "generator": "pad"
+  },
+  {
+   "number": "S70",
+   "key": "pad6",
+   "caption": "The eleven PAD-UFES-20 features in the plane of Lemma 1.",
+   "generator": "pad6"
+  },
+  {
+   "number": "S71",
+   "key": "psi",
+   "caption": "Clipped plug-in endpoints for the disease target on the learner's scale.",
+   "generator": "psi"
+  },
+  {
+   "number": "S72",
+   "key": "nofloor69",
+   "caption": "Clipped plug-in endpoints without a floor on malignant verification.",
+   "generator": "nofloor69"
+  },
+  {
+   "number": "S73",
+   "key": "sharp42",
+   "caption": "Plug-in tipping floor from the stratum formula and an estimated-weight approximation.",
+   "generator": "sharp42"
+  },
+  {
+   "number": "S74",
+   "key": "clip59",
+   "caption": "Lower-tertile lesions with *q̂* ≥ *s* at the point floor, and lesions whose final bound reaches the upper clip.",
+   "generator": "clip59"
+  },
+  {
+   "number": "S75",
+   "key": "qdiag30",
+   "caption": "Fit of the estimates of *q* on the test population.",
+   "generator": "qdiag30"
+  },
+  {
+   "number": "S76",
+   "key": "tail38",
+   "caption": "Events and logit-scale mean of *q* in the outer tertiles of color variegation.",
+   "generator": "tail38"
+  },
+  {
+   "number": "S77",
+   "key": "tail55",
+   "caption": "Lesions with *q̂* below 5 × 10⁻⁴ in the outer tertiles of color variegation.",
+   "generator": "tail55"
+  },
+  {
+   "number": "S78",
+   "key": "psisens25",
+   "caption": "Plug-in tipping floor under calibration and nuisance choices.",
+   "generator": "psisens25"
+  },
+  {
+   "number": "S79",
+   "key": "twofloor25",
+   "caption": "Smallest floor in the low-propensity region that keeps ψ̂_L^ε positive.",
+   "generator": "twofloor25"
+  },
+  {
+   "number": "S80",
+   "key": "vr51p",
+   "caption": "Learned contrasts under three codings of indeterminate histopathology.",
+   "generator": "vr51p"
+  },
+  {
+   "number": "S81",
+   "key": "ind49",
+   "caption": "Histopathology diagnoses of biopsied lesions.",
+   "generator": "ind49"
+  },
+  {
+   "number": "S82",
+   "key": "ind49b",
+   "caption": "Marginal analysis under three codings of indeterminate histopathology.",
+   "generator": "ind49b"
+  },
+  {
+   "number": "S83",
+   "key": "site47",
+   "caption": "Site standardization with common weights on both sides.",
+   "generator": "site47"
+  },
+  {
+   "number": "S84",
+   "key": "site41",
+   "caption": "Marginal analysis by acquisition site.",
+   "generator": "site41"
+  },
+  {
+   "number": "S85",
+   "key": "marginal35",
+   "caption": "Marginal risk ratio of the recorded label between the outer tertiles.",
+   "generator": "marginal35"
+  },
+  {
+   "number": "S86",
+   "key": "repro",
+   "caption": "Where each result comes from.",
+   "generator": null
+  }
+ ],
+ "statements": [
+  "readings72",
+  "semi53",
+  "contain60",
+  "miss53",
+  "semi_bridge",
+  "phase_disagree",
+  "families63",
+  "scale62",
+  "tertiles61",
+  "readout_ratio",
+  "r2_vr5",
+  "headswap60",
+  "B19",
+  "B19",
+  "B_primary",
+  "platt",
+  "patient54",
+  "B_primary",
+  "B19",
+  "B30s",
+  "blocks67",
+  "endpoints63",
+  "half36",
+  "B_primary",
+  "mean54",
+  "B19",
+  "mc29",
+  "center60",
+  "matched56",
+  "pools65",
+  "arms63",
+  "sources66",
+  "dose46_note",
+  "joint44",
+  "dosepairs63",
+  "capcheck71",
+  "aggregation64",
+  "dosesign69",
+  "samefits64",
+  "sign60",
+  "gapscale71",
+  "family68",
+  "bridge55",
+  "bridge56",
+  "bridge70",
+  "g57",
+  "layers69",
+  "export61",
+  "refit61",
+  "support63",
+  "lower64",
+  "protocols65",
+  "floor61",
+  "light63",
+  "light66",
+  "counts60",
+  "B19",
+  "sigma63",
+  "comp65",
+  "proxy54",
+  "quant12",
+  "nofloor69",
+  "recfloor72",
+  "sigma59",
+  "image59",
+  "tail56",
+  "marginal67",
+  "site67",
+  "embed52",
+  "clean54"
+ ]
+}

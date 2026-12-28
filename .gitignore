@@ -1,4 +1,4 @@
-# Whitelist: only code, manuscript, JSON results and one per-replicate CSV summary are tracked.
+# Whitelist: only code, tables, JSON results and one per-replicate CSV summary are tracked.
 *
 !*/
 !/README.md
@@ -9,9 +9,9 @@
 !/analysis_lock.md
 !/Code/*.py
 !/Code/*.sh
-!/paper/*.py
-!/paper/*.md
-!/paper/figures/*.png
+!/Tables/*.py
+!/Tables/*.md
+!/Tables/*.json
 !/Result/*.json
 !/Result/vr68_family_replicates.csv
 !/Result/vr19/*.json
